@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/release/cut-release/commit-tag-push.sh. Profile digest: 7dc354c7b105. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/release/cut-release/commit-tag-push.sh. Profile digest: 901954f7dd74. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Commit the staged version bump, tag the release, and push both (FR-016, FR-067).
 #

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/gate/merge-gate/list-protected-changes.sh. Profile digest: 7dc354c7b105. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/gate/merge-gate/list-protected-changes.sh. Profile digest: 901954f7dd74. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Which files this pull request changes that the profile protects, compared against the
 # merge base as it is now (FR-022, FR-083). The comparison is kept whole for the

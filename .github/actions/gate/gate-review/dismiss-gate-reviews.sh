@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/gate/gate-review/dismiss-gate-reviews.sh. Profile digest: 7dc354c7b105. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/gate/gate-review/dismiss-gate-reviews.sh. Profile digest: 901954f7dd74. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Under `gate.mode: review` the gate's own change requests are answered by apply-review, and when
 # the gate finds the pull request clean they are done with (feature 007 X08, FR-024). They are
